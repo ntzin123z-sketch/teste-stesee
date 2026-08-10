@@ -30,7 +30,7 @@ export default defineConfig(async ({ mode, command }) => {
   // nitro only matters for production builds; keep it out of the dev server.
   if (command === "build") {
     const { nitro } = await import("nitro/vite");
-    plugins.push(nitro({ preset: "node-server" }));
+    plugins.push(nitro({ preset: "vercel" }));
   }
 
   return {
