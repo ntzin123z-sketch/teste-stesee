@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(bun --version)",
+      "Bash(npm --version)",
+      "Read(//tmp/**)",
+      "Bash(tar xzf *)"
+    ]
+  }
+}
